@@ -1,5 +1,3 @@
-[Read the project updates](Updates).
-
 > **Legacy WREN (ESP8266)**
 >
 > This wiki covers the original ESP8266 controller. For the current controller, see the [WREN C5 documentation](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/documentation.html).
@@ -9,7 +7,7 @@ Welcome to the **WREN Recliner Linear Motor Controller** wiki!
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Code docs](https://docs.ditronix.net/code/WREN-Recliner-Linear-Motor-Controller/) · [GitHub Wiki](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/wiki)
+[Code docs](https://docs.ditronix.net/code/WREN-Recliner-Linear-Motor-Controller/) · [GitHub Wiki](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller/wiki/Updates)
 <!-- /ditronix-guide-links -->
 
 These pages have been migrated from the original Wiki pages and hopefully they will assist in the required information.
